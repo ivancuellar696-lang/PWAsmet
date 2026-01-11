@@ -1,0 +1,16 @@
+{
+  "name": "asmet-math",
+  "version": "1.0.0",
+  "description": "App de matemáticas adaptativas con PWA",
+  "main": "index.html",
+  "scripts": {
+    "build-apk": "pwabuilder",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": ["pwa", "math", "education", "adaptive", "learning"],
+  "author": "ASMET CBT ACADEMYC",
+  "license": "MIT",
+  "devDependencies": {
+    "@pwabuilder/cli": "^1.0.0"
+  }
+}

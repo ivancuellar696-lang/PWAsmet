@@ -1,0 +1,36 @@
+{
+  "name": "ASMET CBT ACADEMYC - Plataforma de Matemáticas Adaptativa",
+  "short_name": "ASMET Math",
+  "description": "Sistema de aprendizaje adaptativo de matemáticas con tutores IA, estadísticas, modo oscuro y notificaciones push",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3498db",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "mathematics", "learning"],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ],
+  "features": [
+    "cross-origin-isolated",
+    "push"
+  ]
+}
